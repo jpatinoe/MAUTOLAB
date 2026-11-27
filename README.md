@@ -12,6 +12,8 @@ AUTO produces three types of output files per run:
 
 MAUTOLAB provides a clean, structured, MATLAB-native interface to all three, with both a programmatic API and interactive GUI apps.
 
+![plotbd_app showing the Lorenz bifurcation diagram](docs/screenshots/plotbd_app_bifurcation_diagram.png)
+
 **Tested in MATLAB R2025a.**
 
 ---
@@ -64,10 +66,12 @@ The run tracks:
 - **Branch 2** — the two symmetric non-trivial equilibria C+/C−. A Hopf bifurcation is detected at `rho ≈ 24.74`.
 - **Branches from label 4 onward** — periodic orbits born at the Hopf point, continued in `rho`.
 
-To run the example, copy `b.lrz`, `d.lrz`, `s.lrz` from `examples/` to your working directory and then run:
+The example reads `b.lrz`, `d.lrz` and `s.lrz` from MATLAB's current folder, so run it from inside `examples/`:
 
 ```matlab
-run('examples/example_lorenz.m')
+addpath('/path/to/MAUTOLAB')
+cd('/path/to/MAUTOLAB/examples')
+example_lorenz
 ```
 
 ---
